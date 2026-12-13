@@ -1,0 +1,9 @@
+# One-click setup on Render: Dashboard → New → Blueprint → pick this repo.
+services:
+  - type: web
+    name: kaali-ki-rani
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /healthz

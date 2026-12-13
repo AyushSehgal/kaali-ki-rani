@@ -1,0 +1,14 @@
+{
+  "name": "kaali-ki-rani",
+  "version": "1.0.0",
+  "description": "Kaali ki Rani (Black Queen) — a multiplayer trick-taking card game for any number of players on their own devices.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/simulate.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
