@@ -2,6 +2,8 @@
 
 A multiplayer take on the trick-taking card game **Black Queen**. Any number of players, each on their own phone or laptop. One person creates a room and everyone else joins with a 4-letter code or an invite link.
 
+**Play now: https://kaali-ki-rani.onrender.com** (free hosting, so the first visit after a quiet spell takes about a minute to wake up).
+
 No install step: it's plain Node.js (18+) with zero dependencies.
 
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/AyushSehgal/kaali-ki-rani)
