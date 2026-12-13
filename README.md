@@ -4,6 +4,8 @@ A multiplayer take on the trick-taking card game **Black Queen**. Any number of 
 
 No install step: it's plain Node.js (18+) with zero dependencies.
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/AyushSehgal/kaali-ki-rani)
+
 ## Run it
 
 ```bash
